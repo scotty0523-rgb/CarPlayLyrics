@@ -1,0 +1,37 @@
+{
+  "name": "CarPlayLyrics",
+  "identifier": "com.scotty0523.carplaylyrics.source",
+  "subtitle": "Apple Music 即時同步歌詞 for iOS 26+ CarPlay",
+  "sourceURL": "https://raw.githubusercontent.com/scotty0523-rgb/CarPlayLyrics/main/altstore-source.json",
+  "iconURL": "https://raw.githubusercontent.com/scotty0523-rgb/CarPlayLyrics/main/assets/icon.png",
+  "tintColor": "#FF2D55",
+  "apps": [
+    {
+      "name": "CarPlayLyrics",
+      "bundleIdentifier": "com.example.CarPlayLyrics",
+      "developerName": "scotty0523-rgb",
+      "subtitle": "Apple Music 即時同步歌詞 (CarPlay 即時動態)",
+      "localizedDescription": "自動偵測 Apple Music 正在播放的歌曲與進度，從免費開源 LRCLIB 抓取時間軸同步歌詞，並顯示於 iOS 26+ Apple CarPlay 儀表板、鎖定畫面與動態島。支援台灣繁體自動轉換、離線快取、駕駛大字模式、每首歌時間微調、手動換版本與暫停 5 分鐘自動省電休眠。",
+      "iconURL": "https://raw.githubusercontent.com/scotty0523-rgb/CarPlayLyrics/main/assets/icon.png",
+      "tintColor": "#FF2D55",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-28T02:25:00Z",
+          "localizedDescription": "首版發布：支援 iOS 26 CarPlay 即時動態歌詞、駕駛大字模式、簡轉繁、離線快取、換版本搜尋、時間微調與捷徑全自動化。",
+          "downloadURL": "https://github.com/scotty0523-rgb/CarPlayLyrics/releases/latest/download/CarPlayLyrics.ipa",
+          "size": 950000,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "讀取目前 Apple Music 正在播放的歌曲資訊與播放進度，藉此同步顯示歌詞。"
+        }
+      }
+    }
+  ]
+}
