@@ -1,0 +1,52 @@
+name: CarPlayLyrics
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "18.0"
+  xcodeVersion: "16.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  CarPlayLyrics:
+    type: application
+    platform: iOS
+    sources:
+      - path: CarPlayLyrics
+      - path: Shared
+    info:
+      path: CarPlayLyrics/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.CarPlayLyrics
+        GENERATE_INFOPLIST_FILE: NO
+        SUPPORTS_LIVE_ACTIVITIES: YES
+    dependencies:
+      - target: CarPlayLyricsWidget
+        embed: true
+      - sdk: CarPlay.framework
+      - sdk: MediaPlayer.framework
+      - sdk: ActivityKit.framework
+      - sdk: AVFoundation.framework
+
+  CarPlayLyricsWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: CarPlayLyricsWidget
+      - path: Shared
+    info:
+      path: CarPlayLyricsWidget/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.CarPlayLyrics.Widget
+        GENERATE_INFOPLIST_FILE: NO
+        SKIP_INSTALL: YES
+    dependencies:
+      - sdk: WidgetKit.framework
+      - sdk: ActivityKit.framework
+      - sdk: SwiftUI.framework
